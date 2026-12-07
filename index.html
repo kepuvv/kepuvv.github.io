@@ -52,7 +52,16 @@
       font-size: 14px;
     }
     .visitor-counter {
-    margin-left: 2rem; /* or 20px, 30px, etc. */
+      position: fixed;
+      bottom: 12px;
+      left: 12px;
+      line-height: 0;
+      opacity: 0.65;
+    }
+    .visitor-counter img {
+      display: block;
+      max-width: 100%;
+      height: auto;
     }
   </style>
 </head>
@@ -118,9 +127,7 @@
   </div>
 
   <div class="visitor-counter">
-  <!-- hitwebcounter Code START -->
-  <img src="https://www.hitwebcounter.com/counter/counter.php?page=21496770&amp;style=0007&amp;nbdigits=5&amp;type=page" decoding="async" style="border:0;max-width:100%;height:auto;" />
-  <!-- hitwebcounter Code END -->
+    <img src="https://hitscounter.dev/api/count?url=https%3A%2F%2Fkepuvv.github.io&amp;label=visits&amp;style=flat&amp;icon=eye&amp;color=%236e7681" alt="Site visits" decoding="async" />
   </div>
 </body>
 </html>
